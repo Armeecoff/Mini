@@ -11,8 +11,6 @@ app = FastAPI()
 GITHUB_RAW_URL = os.getenv(
     "GITHUB_RAW_URL",
     "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/Vless-Reality-White-Lists-Rus-Mobile.txt"
-    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-CIDR-RU-checked.txt"    # Пример публичного листа с конфигами
-    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-SNI-RU-all.txt"
 )
 
 # Шаблоны для HTML
